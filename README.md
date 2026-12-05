@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @adrianAMdev
-- 👀 I’m interested in art
-- 🌱 I’m currently learning blockchain development
-- 💞️ I’m looking to collaborate on interactive art installation
-- 📫 You can reach me in hello@adrianaguilmallea.com
+👋 Hi, I’m @adrianAMdev
+- 👀 I’m interested in art, visual experiences, and creative technology
+- 🌱 I’m currently learning software development and AI coding
+- 💞️ I’m looking to collaborate on interactive art installations and creative digital projects
+- 📫 You can reach me at hello@adrianaguilmallea.com
 
 <!---
 adrianAMdev/adrianAMdev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
